@@ -24,8 +24,11 @@ Built with Rust + Tauri 2 and Vue 3, developed with Claude Code.
 ## 🛠️ What I work with
 
 **Languages:** Python · PHP (Symfony) · Rust · TypeScript/JavaScript (Vue) · Swift · SQL
+
 **Data:** Apache Airflow · ETL/ELT · MySQL · PostgreSQL
+
 **Infrastructure:** Linux (Debian/Ubuntu) · Docker · Ansible · Puppet · Vault · Jenkins · AWS (EC2, S3) · Grafana
+
 **AI:** Claude Code · Cursor · MCP · local LLMs (Ollama) · scikit-learn · MLflow
 
 ## 🎮 Earlier
